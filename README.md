@@ -1,10 +1,17 @@
-[![](https://badgen.net/npm/dt/ngx-print)](https://www.npmjs.com/package/ngx-print) [![](https://travis-ci.org/selemxmn/ngx-print.svg?branch=master)](https://travis-ci.org/selemxmn/ngx-print) [![Coverage Status](https://coveralls.io/repos/github/selemxmn/ngx-print/badge.svg?branch=unit-tests)](https://coveralls.io/github/selemxmn/ngx-print?branch=unit-tests)
+# ngx-print
 
-**[Live demo](https://ngx-print.github.io/ngx-print/)**
+**Plug n' play Angular library to print sections of your page.**
 
-# ngx-print : *plug n' play Angular directive to print your stuff*
-This directive makes printing your HTML sections smooth and easy in your Angular application. It is inspired from the old [AngularJS ngPrint](https://github.com/gilf/ngPrint) directive.
-***Enjoy! Contributions are so welcomed :)***
+[![npm version](https://img.shields.io/npm/v/ngx-print)](https://www.npmjs.com/package/ngx-print)
+[![npm downloads](https://img.shields.io/npm/dm/ngx-print)](https://www.npmjs.com/package/ngx-print)
+[![Demo deployment](https://github.com/ngx-print/ngx-print/actions/workflows/deploy-demo.yml/badge.svg?branch=main)](https://github.com/ngx-print/ngx-print/actions/workflows/deploy-demo.yml)
+[![License: MIT](https://img.shields.io/npm/l/ngx-print)](LICENSE)
+
+**[Live demo](https://ngx-print.github.io/ngx-print/)** · [Setup](#setup) · [Options](#optional-properties) · [Use as a service](#using-ngxprint-as-a-service-v15) · [Changelog](CHANGELOG.md)
+
+[![The ngx-print demo, with print options beside a sample invoice](docs/demo.jpg)](https://ngx-print.github.io/ngx-print/)
+
+Inspired by the AngularJS [ngPrint](https://github.com/gilf/ngPrint) directive. Contributions are welcome!
 
 ## Dependencies
 
