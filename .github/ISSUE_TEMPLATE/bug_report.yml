@@ -1,0 +1,53 @@
+name: Bug report
+description: Something isn't printing or behaving as it should
+labels: [bug]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Include what you expected instead. Screenshots help.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: How can we reproduce it?
+      description: Share the steps, the template or service code you use, or a link to a small example.
+    validations:
+      required: true
+  - type: input
+    id: ngx-print-version
+    attributes:
+      label: ngx-print version
+      placeholder: 22.2.1
+    validations:
+      required: true
+  - type: input
+    id: angular-version
+    attributes:
+      label: Angular version
+      placeholder: 22.2.1
+    validations:
+      required: true
+  - type: dropdown
+    id: print-method
+    attributes:
+      label: Which printMethod do you use?
+      multiple: true
+      options:
+        - iframe
+        - window
+        - tab
+        - Not set
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and operating system
+      placeholder: Chrome 140 on Windows 11
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Anything else?

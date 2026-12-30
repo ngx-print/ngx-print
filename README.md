@@ -11,7 +11,7 @@
 
 [![The ngx-print demo, with print options beside a sample invoice](docs/demo.jpg)](https://ngx-print.github.io/ngx-print/)
 
-Inspired by the AngularJS [ngPrint](https://github.com/gilf/ngPrint) directive. Contributions are welcome!
+Inspired by the AngularJS [ngPrint](https://github.com/gilf/ngPrint) directive. [Contributions](CONTRIBUTING.md) are welcome!
 
 ## Dependencies
 
